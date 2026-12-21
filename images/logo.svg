@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- KnownAI brand mark (v1.12.0): the doorbell. 1 unit = 1 mm; the
+     body is 12 x 22 mm with its top-left corner at 0,0. Five closed
+     loops in one even-odd path, in order: body (r 5.5), lens hole
+     (r 3, centre 6,5.25), lens pupil (r 1.5), button (r 3.5, centre
+     6,13.25), speaker slot (4.5 x 1.5). Fill only, straight lines and
+     cubic curves, one path and nothing nested, for Sketch.importSVG.
+     The app draws the same shape: icons.svg, symbol i-logo. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="12mm" height="22mm" viewBox="0 0 12 22">
+<path fill="#1b1917" fill-rule="evenodd" d="M5.5 0 L6.5 0 C9.5376 0 12 2.4624 12 5.5 L12 16.5 C12 19.5376 9.5376 22 6.5 22 L5.5 22 C2.4624 22 0 19.5376 0 16.5 L0 5.5 C0 2.4624 2.4624 0 5.5 0 Z
+M6 2.25 C7.6569 2.25 9 3.5931 9 5.25 C9 6.9069 7.6569 8.25 6 8.25 C4.3431 8.25 3 6.9069 3 5.25 C3 3.5931 4.3431 2.25 6 2.25 Z
+M6 3.75 C6.8284 3.75 7.5 4.4216 7.5 5.25 C7.5 6.0784 6.8284 6.75 6 6.75 C5.1716 6.75 4.5 6.0784 4.5 5.25 C4.5 4.4216 5.1716 3.75 6 3.75 Z
+M6 9.75 C7.933 9.75 9.5 11.317 9.5 13.25 C9.5 15.183 7.933 16.75 6 16.75 C4.067 16.75 2.5 15.183 2.5 13.25 C2.5 11.317 4.067 9.75 6 9.75 Z
+M4.5 18.5 L7.5 18.5 C7.9142 18.5 8.25 18.8358 8.25 19.25 C8.25 19.6642 7.9142 20 7.5 20 L4.5 20 C4.0858 20 3.75 19.6642 3.75 19.25 C3.75 18.8358 4.0858 18.5 4.5 18.5 Z"/>
+</svg>
