@@ -17,14 +17,16 @@ It knows who's at the door, and the faces never leave the house.</p>
 <p align="center">
   <b>Omar Shuhail · Khalid Alhammadi · Ibrahim Alali · Salim Alburaimi</b><br>
   Supervisors: Mr Salif Ndiaye · Mr Muhammad Siddiqui<br>
-  Computing and AI (CAI) capstone · Group 2 · Grade 12 · Applied Technology School Sharjah · 2026
+  Applied Technology School Sharjah · 2026
 </p>
 
 ---
 
 ## The problem
 
-A normal doorbell sounds the same for your brother and for a stranger. Many popular smart doorbells fix that by uploading video of every visitor to cloud servers and keeping their cameras busy all day. That uses energy and data-centre capacity, puts families' faces on someone else's servers, and these devices are often sealed, so one failed part can mean replacing the whole device.
+A front door sees moments that matter, but today's doorbells only record them. A young child can open the door and walk out while the parents are busy in another room. A delivery driver can ring, get no answer and drive away, and the parcel makes a second trip. A normal doorbell sees both moments and understands neither. Many smart doorbells answer by uploading video of every visitor to cloud servers all day: that uses energy and data-centre capacity, puts families' faces on someone else's servers, and the devices are often sealed, so one failed part means replacing the whole unit.
+
+We wanted a door that knows who is there and tells the family what matters, without sending a single picture out of the house.
 
 ## What KnownAI does
 
@@ -37,6 +39,12 @@ A normal doorbell sounds the same for your brother and for a stranger. Many popu
 
 <p align="center"><img src="images/demo.gif" alt="A few seconds of the KnownAI showcase video" width="70%"><br>
 <sub>From our showcase video: <a href="docs/KnownAI_video.mp4">watch the full video (81 s)</a></sub></p>
+
+## How it can help in these cases
+
+- **A child going out alone.** KnownAI already knows each family member by face, so it can help parents by alerting them when a child is seen at the door without an adult.
+- **A delivery driver waiting.** The family is told the moment someone is at the door and can answer through the intercom, so the driver does not have to leave. The same camera can help further by recognising a courier's uniform or a parcel in their hands, and a package compartment can hold the delivery.
+- **Still private.** These uses stay inside the house like every other feature, and the system only wakes when the radar sees someone.
 
 ## How a visit works
 
