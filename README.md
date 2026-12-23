@@ -4,7 +4,7 @@
 
 <h1 align="center">KnownAI</h1>
 <p align="center"><b>A privacy-first, low-power edge-AI doorbell and smart lock.</b><br>
-It knows who's at the door, and the faces never leave the house.</p>
+It knows who's at the door, and the recognition stays inside the house.</p>
 
 <p align="center">
   <img alt="Prototype" src="https://img.shields.io/badge/status-working%20prototype-2ea043">
@@ -26,7 +26,7 @@ It knows who's at the door, and the faces never leave the house.</p>
 
 A front door sees moments that matter, but today's doorbells only record them. A young child can open the door and walk out while the parents are busy in another room. A delivery driver can ring, get no answer and drive away, and the parcel makes a second trip. A normal doorbell sees both moments and understands neither. Many smart doorbells answer by uploading video of every visitor to cloud servers all day: that uses energy and data-centre capacity, puts families' faces on someone else's servers, and the devices are often sealed, so one failed part means replacing the whole unit.
 
-We wanted a door that knows who is there and tells the family what matters, without sending a single picture out of the house.
+We wanted a door that knows who is there and tells the family what matters, without streaming video to the cloud.
 
 ## What KnownAI does
 
